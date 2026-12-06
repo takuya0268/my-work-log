@@ -1,0 +1,3 @@
+# Permit retrieval of the HTML robots directive.
+User-agent: *
+Allow: /my-work-log/
